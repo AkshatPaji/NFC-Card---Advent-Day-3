@@ -64,9 +64,11 @@ Manufacturing quote from JLCPCB:
 
 
 ## Schematic
-<img width="815" height="747" alt="image" src="https://github.com/user-attachments/assets/883f75fd-909a-4d6a-b4f7-082fba0e157e" />
+<img width="1237" height="853" alt="image" src="https://github.com/user-attachments/assets/176c23a8-b3db-4551-9c14-83845dc2b3a2" />
+
 
 
 
 ## 3D View
-<img width="752" height="740" alt="image" src="https://github.com/user-attachments/assets/eb1910ed-9bfb-4a13-94c2-41305e455f69" />
+<img width="815" height="747" alt="image" src="https://github.com/user-attachments/assets/0f6a6898-b1aa-4baa-91cd-0e687ab016c7" />
+
